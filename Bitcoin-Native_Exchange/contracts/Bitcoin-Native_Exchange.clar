@@ -294,7 +294,6 @@
 )
 
 ;; Read-only functions
-
 ;; Get pool information
 (define-read-only (get-pool (token-a principal) (token-b principal))
   (map-get? liquidity-pools (get-pool-id token-a token-b))
