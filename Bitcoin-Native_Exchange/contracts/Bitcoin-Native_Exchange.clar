@@ -93,7 +93,6 @@
   (< (hash160 (unwrap-panic (to-consensus-buff? addr1))) 
      (hash160 (unwrap-panic (to-consensus-buff? addr2))))
 )
-
 ;; Get standardized pool ID (smaller address first)
 (define-private (get-pool-id (token-a principal) (token-b principal))
   (if (simple-principal-compare token-a token-b)
