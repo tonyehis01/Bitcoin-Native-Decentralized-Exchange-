@@ -87,7 +87,6 @@
     )
   )
 )
-
 ;; Simple principal comparison for ordering
 (define-private (simple-principal-compare (addr1 principal) (addr2 principal))
   ;; Use hash160 to create deterministic ordering of principals
