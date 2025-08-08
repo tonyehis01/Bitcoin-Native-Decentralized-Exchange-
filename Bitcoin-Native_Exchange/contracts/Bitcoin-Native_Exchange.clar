@@ -248,7 +248,6 @@
     )
   )
 )
-
 ;; Swap tokens
 (define-public (swap 
   (token-in principal) 
