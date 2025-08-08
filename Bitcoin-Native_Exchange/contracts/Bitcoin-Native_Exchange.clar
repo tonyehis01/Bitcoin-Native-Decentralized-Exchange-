@@ -200,7 +200,6 @@
     )
   )
 )
-
 ;; Remove liquidity from pool
 (define-public (remove-liquidity 
   (token-a principal) 
