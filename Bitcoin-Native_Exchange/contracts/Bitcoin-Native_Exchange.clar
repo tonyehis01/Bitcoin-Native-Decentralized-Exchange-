@@ -188,7 +188,6 @@
           total-supply: (+ total-supply liquidity)
         })
       )
-      
       ;; Update user liquidity position
       (let ((current-liquidity (default-to u0 (get liquidity (map-get? liquidity-positions { pool-id: pool-id, provider: tx-sender })))))
         (map-set liquidity-positions
