@@ -114,7 +114,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new liquidity pool
 (define-public (create-pool (token-a principal) (token-b principal) (amount-a uint) (amount-b uint))
   (let 
