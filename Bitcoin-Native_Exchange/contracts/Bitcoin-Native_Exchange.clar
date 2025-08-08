@@ -303,7 +303,6 @@
 (define-read-only (get-liquidity-position (token-a principal) (token-b principal) (user principal))
   (map-get? liquidity-positions { pool-id: (get-pool-id token-a token-b), provider: user })
 )
-
 ;; Get output amount for a given input
 (define-read-only (get-amount-out-quote (token-in principal) (token-out principal) (amount-in uint))
   (let 
